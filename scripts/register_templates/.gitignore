@@ -1,0 +1,3 @@
+.import_state.json
+__pycache__/
+*.import-result.csv
